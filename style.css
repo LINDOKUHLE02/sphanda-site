@@ -118,6 +118,67 @@ h2{
   box-shadow:0 12px 28px rgba(0,0,0,0.07);
   transition:0.25s ease;
 }
+/* MOBILE RESPONSIVE FIX */
+
+@media (max-width:900px){
+
+  /* HERO SECTION STACK */
+  .hero,
+  .hero-split{
+    grid-template-columns:1fr;
+    padding:110px 6% 60px;
+  }
+
+  .hero-left{
+    order:2;
+  }
+
+  .hero-right{
+    order:1;
+  }
+
+  /* HERO TEXT SIZE */
+  .hero-left h1{
+    font-size:42px;
+    line-height:1.2;
+  }
+
+  .hero-left p{
+    font-size:17px;
+  }
+
+  /* STACK HERO IMAGES */
+  .hero-right img{
+    height:200px;
+  }
+
+  /* BIO SECTION STACK */
+  .bio-container{
+    grid-template-columns:1fr;
+    text-align:center;
+    gap:30px;
+  }
+
+  .bio img{
+    height:340px;
+  }
+
+  /* SERVICES GRID */
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  /* NAVBAR LINKS SMALLER */
+  nav a{
+    margin-left:15px;
+    font-size:14px;
+  }
+
+  /* SECTION TITLES */
+  h2{
+    font-size:32px;
+  }
+}
 
 form{
   max-width:450px;
